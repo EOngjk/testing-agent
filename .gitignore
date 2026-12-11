@@ -1,0 +1,13 @@
+# Sensitive audit data & run outputs
+data/
+runs/
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/

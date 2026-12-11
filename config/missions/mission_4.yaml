@@ -1,0 +1,17 @@
+mission_id: mission_4
+mission_name: "Mission 4 - Access Controls & Third-Party Oversight"
+description: "Annual regulatory testing of privileged access reviews, vendor attestations, and audit logs."
+workpaper:
+  sheet_name: "Test Steps"
+  header_row: 1
+  start_row: 2
+  columns:
+    test_id: "A"
+    control_objective: "B"
+    test_step: "C"
+    referenced_materials: "D"
+    status: "E"
+    work_performed: "F"
+    findings_and_limitations: "G"
+    citations: "H"
+    review_flag: "I"

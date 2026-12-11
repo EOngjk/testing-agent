@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audit-testing-agent"
+version = "0.1.0"
+description = "Automated annual regulatory audit testing agent with hybrid deterministic + enterprise LLM execution"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.2.0",
+    "pyyaml>=6.0.1",
+    "openpyxl>=3.1.2",
+    "python-docx>=1.1.0",
+    "pandas>=2.2.0",
+    "duckdb>=1.0.0",
+    "pymupdf>=1.24.0",
+    "extract-msg>=0.48.0",
+    "pillow>=10.3.0",
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+    "litellm>=1.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+]
+
+[project.scripts]
+audit-agent = "audit_agent.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,9 @@
+# Enterprise LLM routing configuration
+# Environment variables in .env override these defaults when set.
+provider: azure
+reasoning_model: azure/gpt-4o
+vision_model: azure/gpt-4o
+temperature: 0.0
+max_tokens: 4096
+timeout_seconds: 120
+max_retries: 3

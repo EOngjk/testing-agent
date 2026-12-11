@@ -1,0 +1,17 @@
+mission_id: mission_1
+mission_name: "Mission 1 - Regulatory Governance & Approvals"
+description: "Annual regulatory testing of governance policies, committee approvals, and reconciliations."
+workpaper:
+  sheet_name: "Test Steps"
+  header_row: 1
+  start_row: 2
+  columns:
+    test_id: "A"
+    control_objective: "B"
+    test_step: "C"
+    referenced_materials: "D"
+    status: "E"
+    work_performed: "F"
+    findings_and_limitations: "G"
+    citations: "H"
+    review_flag: "I"

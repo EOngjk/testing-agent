@@ -1,0 +1,17 @@
+mission_id: mission_2
+mission_name: "Mission 2 - Regulatory Reporting & Data Integrity"
+description: "Annual regulatory testing of statutory filings, reconciliation accuracy, and sign-offs."
+workpaper:
+  sheet_name: "Test Steps"
+  header_row: 1
+  start_row: 2
+  columns:
+    test_id: "A"
+    control_objective: "B"
+    test_step: "C"
+    referenced_materials: "D"
+    status: "E"
+    work_performed: "F"
+    findings_and_limitations: "G"
+    citations: "H"
+    review_flag: "I"
